@@ -4,14 +4,14 @@
     "name": "多变迷宫技能",
     "author": "Nero",
     "description": "根据所选职能，在 PR 队列中安排已装备的多变技能。",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "tags": [
       "combat",
       "utility"
     ],
     "apiVersion": 15,
     "referencePromeVersion": "1.5.11.1",
-    "downloadUrl": "https://raw.githubusercontent.com/Nero0421/Nero-PR-Plugins/main/packages/PromeVariantActions/PromeVariantActions-0.1.2.zip",
-    "sha256": "6fe48e679cadaf2186e1abf68573713dc88c255a9d538e250afe230f7ace49b4"
+    "downloadUrl": "https://raw.githubusercontent.com/Nero0421/Nero-PR-Plugins/main/packages/PromeVariantActions/PromeVariantActions-0.1.3.zip",
+    "sha256": "66942577fe05e77923300ba0d88cf41ddd3295091144113c724ce2ec8d3f73f2"
   }
 ]
